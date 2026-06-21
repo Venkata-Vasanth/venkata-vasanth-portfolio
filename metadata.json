@@ -1,0 +1,6 @@
+{
+  "name": "Venkata Vasanth Portfolio",
+  "description": "AI Engineer Portfolio with dynamic ML and Generative AI showcases and an interactive AI Interviewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
